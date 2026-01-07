@@ -1,0 +1,1 @@
+# Basic form to learn JS
